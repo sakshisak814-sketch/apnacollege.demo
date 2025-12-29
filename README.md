@@ -1,3 +1,4 @@
 # apnacollege.demo
-This is my first git repository
-author - sakshi suryawamshi
+This is my first git repository.
+<br>
+Author - sakshi suryawamshi
